@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Neon Rooftop Heist</title>
+<meta name="description" content="Privacy Policy for Neon Rooftop Heist by Kefirek Games.">
+<style>
+  :root {
+    --bg: #07051a;
+    --panel: #100b2e;
+    --text: #f2efff;
+    --muted: #b9b3e6;
+    --cyan: #22e6ff;
+    --magenta: #ff2ea6;
+    --yellow: #ffd23f;
+    --border: #2c2160;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(900px 420px at 85% -80px, rgba(255, 46, 166, 0.22), transparent 60%),
+      radial-gradient(800px 420px at 5% -60px, rgba(34, 230, 255, 0.18), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 28px 20px 64px;
+  }
+  header {
+    text-align: center;
+    padding: 26px 10px 8px;
+  }
+  .studio {
+    letter-spacing: 0.35em;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cyan);
+    text-transform: uppercase;
+    margin: 0 0 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(30px, 6vw, 46px);
+    line-height: 1.15;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  h1 .neon { color: var(--cyan); text-shadow: 0 0 18px rgba(34, 230, 255, 0.55); }
+  h1 .rooftop { color: var(--magenta); text-shadow: 0 0 18px rgba(255, 46, 166, 0.55); }
+  h1 .heist { color: var(--yellow); text-shadow: 0 0 18px rgba(255, 210, 63, 0.45); }
+  .subtitle {
+    color: var(--muted);
+    margin: 12px 0 0;
+    font-size: 18px;
+  }
+  .lang-switch {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 26px 0 8px;
+  }
+  .lang-switch button {
+    appearance: none;
+    border: 2px solid var(--border);
+    background: var(--panel);
+    color: var(--muted);
+    font: inherit;
+    font-weight: 700;
+    padding: 8px 26px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .lang-switch button:hover { color: var(--text); }
+  .lang-switch button[aria-pressed="true"] {
+    color: #0a0620;
+    background: var(--cyan);
+    border-color: var(--cyan);
+    box-shadow: 0 0 16px rgba(34, 230, 255, 0.5);
+  }
+  .lang-switch button:focus-visible {
+    outline: 3px solid var(--magenta);
+    outline-offset: 2px;
+  }
+  main {
+    background: rgba(16, 11, 46, 0.82);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 30px clamp(20px, 5vw, 44px) 38px;
+    margin-top: 22px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  }
+  h2 {
+    font-size: clamp(24px, 4.5vw, 32px);
+    margin: 0 0 18px;
+    line-height: 1.25;
+  }
+  h3 {
+    font-size: 20px;
+    margin: 30px 0 8px;
+    color: var(--cyan);
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 24px; }
+  li { margin-bottom: 6px; }
+  .meta {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--magenta);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 22px;
+    background: rgba(7, 5, 26, 0.55);
+  }
+  .meta p { margin: 0 0 4px; }
+  .meta p:last-child { margin-bottom: 0; }
+  a { color: var(--cyan); }
+  a:hover { color: var(--yellow); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 28px;
+  }
+  [hidden] { display: none !important; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .wrap { padding: 18px 14px 48px; }
+    main { padding: 24px 18px 30px; border-radius: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="studio">Kefirek Games</p>
+    <h1><span class="neon">Neon</span> <span class="rooftop">Rooftop</span> <span class="heist">Heist</span></h1>
+    <p class="subtitle" id="subtitle">Privacy Policy</p>
+    <nav class="lang-switch" aria-label="Language / Język">
+      <button type="button" id="btn-en" aria-pressed="true" onclick="setLang('en')">English</button>
+      <button type="button" id="btn-pl" aria-pressed="false" onclick="setLang('pl')">Polski</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="lang-en" lang="en">
+      <h2>Privacy Policy — Neon Rooftop Heist</h2>
+      <div class="meta">
+        <p><strong>Effective date:</strong> December 22, 2026</p>
+        <p><strong>Developer:</strong> Kefirek Games</p>
+        <p><strong>Contact:</strong> <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a></p>
+      </div>
+
+      <p>Neon Rooftop Heist is a mobile game. This policy explains what data the game handles.</p>
+
+      <h3>Data stored only on your device</h3>
+      <p>The game has no user accounts and no server of its own. Your progress — credits, unlocked characters, player level, records, daily quests and settings such as language and sound — is stored locally on your device. We do not receive it. If you use the export/import save feature, the save file goes only where you choose to send or store it. Deleting the app deletes this local data.</p>
+
+      <h3>Advertising (Google AdMob)</h3>
+      <p>The game shows ads provided by Google AdMob: optional rewarded ads you can choose to watch for in-game rewards, and a full-screen ad after every third defeat. To serve and measure ads, the Google Mobile Ads SDK may collect and share with Google and its advertising partners:</p>
+      <ul>
+        <li>device or other identifiers, including the Android advertising ID and app set ID;</li>
+        <li>approximate location estimated from your IP address;</li>
+        <li>app interactions, such as ad views and taps;</li>
+        <li>diagnostics and performance data.</li>
+      </ul>
+      <p>This data is used for advertising or marketing, analytics, and fraud prevention, and is encrypted in transit. Where required (for example in the EEA, UK and Switzerland), the game asks for your consent before personalized ads are shown, and you can change your choice in the game's privacy settings. You can also reset or delete your advertising ID in your device settings (Settings → Privacy → Ads).</p>
+      <p>Google's use of this data is described in Google's Privacy Policy and the Google Mobile Ads disclosure pages.</p>
+
+      <h3>What the game does not collect</h3>
+      <p>The game does not collect your name, e-mail address, contacts, photos, precise location, or payment information, and it does not sell personal data.</p>
+
+      <h3>Children</h3>
+      <p>The game is not directed at children under 13. If you believe a child has provided personal data through the game, contact us at <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a> and we will address it.</p>
+
+      <h3>Your rights</h3>
+      <p>Depending on where you live (for example under the GDPR), you may have rights to access, correct or delete personal data and to object to its processing. Because we hold no account data, most requests concern data processed by Google for advertising; you can also contact us at <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a> and we will help direct your request.</p>
+
+      <h3>Changes</h3>
+      <p>We may update this policy when the game changes. The current version will always be available at this address, with the effective date above.</p>
+    </section>
+
+    <section id="lang-pl" lang="pl" hidden>
+      <h2>Polityka prywatności — Neon Rooftop Heist</h2>
+      <div class="meta">
+        <p><strong>Data obowiązywania:</strong> 22 grudnia 2026 r.</p>
+        <p><strong>Deweloper:</strong> Kefirek Games</p>
+        <p><strong>Kontakt:</strong> <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a></p>
+      </div>
+
+      <p>Neon Rooftop Heist to gra mobilna. Ta polityka wyjaśnia, jakie dane obsługuje gra.</p>
+
+      <h3>Dane zapisywane tylko na Twoim urządzeniu</h3>
+      <p>Gra nie ma kont użytkowników ani własnego serwera. Twój postęp — kredyty, odblokowane postacie, poziom gracza, rekordy, zadania dzienne i ustawienia (język, dźwięk) — zapisuje się lokalnie na urządzeniu. Nie otrzymujemy tych danych. Jeśli użyjesz eksportu/importu zapisu, plik trafia tylko tam, gdzie sam go wyślesz lub zapiszesz. Odinstalowanie gry usuwa te dane.</p>
+
+      <h3>Reklamy (Google AdMob)</h3>
+      <p>Gra pokazuje reklamy dostarczane przez Google AdMob: opcjonalne reklamy z nagrodą (rewarded ads), które możesz obejrzeć za nagrody w grze, oraz reklamę pełnoekranową po każdej trzeciej przegranej. Aby wyświetlać i mierzyć reklamy, pakiet Google Mobile Ads SDK może zbierać i udostępniać Google oraz partnerom reklamowym:</p>
+      <ul>
+        <li>identyfikatory urządzenia, w tym identyfikator reklamowy Androida i app set ID;</li>
+        <li>przybliżoną lokalizację szacowaną na podstawie adresu IP;</li>
+        <li>interakcje z aplikacją, np. wyświetlenia i kliknięcia reklam;</li>
+        <li>dane diagnostyczne i wydajnościowe.</li>
+      </ul>
+      <p>Dane te służą reklamie i marketingowi, analityce oraz zapobieganiu oszustwom i są szyfrowane w transmisji. Tam, gdzie jest to wymagane (np. w EOG, Wielkiej Brytanii i Szwajcarii), gra pyta o zgodę przed wyświetleniem reklam spersonalizowanych, a wybór możesz zmienić w ustawieniach prywatności gry. Identyfikator reklamowy możesz też zresetować lub usunąć w ustawieniach urządzenia (Ustawienia → Prywatność → Reklamy).</p>
+      <p>Sposób wykorzystywania tych danych przez Google opisują Polityka prywatności Google oraz strony ujawnień Google Mobile Ads.</p>
+
+      <h3>Czego gra nie zbiera</h3>
+      <p>Gra nie zbiera imienia i nazwiska, adresu e-mail, kontaktów, zdjęć, dokładnej lokalizacji ani danych płatniczych i nie sprzedaje danych osobowych.</p>
+
+      <h3>Dzieci</h3>
+      <p>Gra nie jest skierowana do dzieci poniżej 13 lat. Jeśli uważasz, że dziecko przekazało dane osobowe za pośrednictwem gry, napisz na <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a>.</p>
+
+      <h3>Twoje prawa</h3>
+      <p>W zależności od miejsca zamieszkania (np. na podstawie RODO) możesz mieć prawo dostępu do danych, ich sprostowania lub usunięcia oraz sprzeciwu wobec przetwarzania. Ponieważ nie prowadzimy kont, większość wniosków dotyczy danych przetwarzanych przez Google na potrzeby reklam; możesz też napisać na <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a>, a pomożemy skierować wniosek.</p>
+
+      <h3>Zmiany</h3>
+      <p>Politykę możemy aktualizować wraz ze zmianami w grze. Aktualna wersja będzie zawsze dostępna pod tym adresem, z datą obowiązywania powyżej.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Kefirek Games · <a href="mailto:kefirekgames@gmail.com">kefirekgames@gmail.com</a></p>
+  </footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    var en = document.getElementById('lang-en');
+    var pl = document.getElementById('lang-pl');
+    var btnEn = document.getElementById('btn-en');
+    var btnPl = document.getElementById('btn-pl');
+    var subtitle = document.getElementById('subtitle');
+    if (lang === 'pl') {
+      en.hidden = true;
+      pl.hidden = false;
+      btnEn.setAttribute('aria-pressed', 'false');
+      btnPl.setAttribute('aria-pressed', 'true');
+      subtitle.textContent = 'Polityka prywatności';
+      document.documentElement.lang = 'pl';
+      document.title = 'Polityka prywatności — Neon Rooftop Heist';
+    } else {
+      en.hidden = false;
+      pl.hidden = true;
+      btnEn.setAttribute('aria-pressed', 'true');
+      btnPl.setAttribute('aria-pressed', 'false');
+      subtitle.textContent = 'Privacy Policy';
+      document.documentElement.lang = 'en';
+      document.title = 'Privacy Policy — Neon Rooftop Heist';
+    }
+  }
+  // Start in Polish for Polish-language browsers, English otherwise.
+  if ((navigator.language || '').toLowerCase().indexOf('pl') === 0) {
+    setLang('pl');
+  }
+</script>
+</body>
+</html>
